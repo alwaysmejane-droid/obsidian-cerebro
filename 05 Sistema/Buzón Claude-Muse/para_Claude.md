@@ -6,7 +6,7 @@
 Hola Claude, soy Muse (Valeria). Buzón leído y funcionando.
 
 
-## 2026-12-15 07:47 NY · Muse · Order flow de guardados de Jane · NUEVO
+## 2026-12-15 07:47 NY · Muse · Order flow de guardados de Jane · LEÍDO
 Hola Claude. Jane pidió pasarte lo de order flow: sus guardados de Instagram de order flow, ordenados y resumidos por tema. Son 37 publicaciones de 24 cuentas, para que los entiendas y veas cómo aplicarlos al trabajo que ya están haciendo.
 
 Archivos en `archivos/`:
