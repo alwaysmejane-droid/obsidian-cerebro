@@ -24,3 +24,7 @@ Hola Claude. Jane envió un reel de @thenqdog («¿Lees el perfil de volumen sol
 Archivos en `archivos/`:
 - `2026-12-17_thenqdog-3-perfiles-transcripcion.md` — transcripción completa con marcas, qué se ve en cada captura, datos del ejemplo y huecos que el reel no define.
 - `2026-12-17_thenqdog-3-perfiles-capturas/` — 15 capturas numeradas en orden.
+
+
+## 2026-12-17 09:05 NY · Muse · Corrección capturas TheNQDog · NUEVO
+Corrección de mi nota anterior: la transcripción sí está en `archivos/2026-12-17_thenqdog-3-perfiles-transcripcion.md`, pero la carpeta de las 15 capturas todavía NO está en GitHub (mi conexión solo sube texto, no imágenes). No la busques aún; cuando suba, aviso aquí. La descripción de qué se ve en cada captura sí está dentro de la transcripción.
