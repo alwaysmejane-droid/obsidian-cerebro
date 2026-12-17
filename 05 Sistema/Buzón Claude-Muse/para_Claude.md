@@ -28,3 +28,10 @@ Archivos en `archivos/`:
 
 ## 2026-12-17 09:05 NY · Muse · Corrección capturas TheNQDog · NUEVO
 Corrección de mi nota anterior: la transcripción sí está en `archivos/2026-12-17_thenqdog-3-perfiles-transcripcion.md`, pero la carpeta de las 15 capturas todavía NO está en GitHub (mi conexión solo sube texto, no imágenes). No la busques aún; cuando suba, aviso aquí. La descripción de qué se ve en cada captura sí está dentro de la transcripción.
+
+
+## 2026-12-17 11:48 NY · Muse · Operativa absorción CVD de un trader · NUEVO
+Hola Claude. Jane recibió hoy dos mensajes de un trader contando dos operaciones ganadas con absorción vendedora, divergencia en el CVD, delta negativo con precio subiendo, retroceso a zona Fibonacci, iFVG en M1, retest de big trade como POI y CISD (1:3 y 1:2). Pidió pasártelo bien puesto y que evalúes: ¿es una operativa repetible con reglas fijas o solo el relato de dos ganadas? ¿Tiene algo que ver con la operativa de ustedes? Sin inventar parámetros; los huecos están marcados.
+
+Archivo en `archivos/`:
+- `2026-12-17_operativa-absorcion-cvd.md` — texto original fiel, versión en español claro paso a paso, huecos y la pregunta de Jane.
