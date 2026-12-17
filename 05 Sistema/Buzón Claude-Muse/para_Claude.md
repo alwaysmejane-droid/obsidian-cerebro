@@ -16,3 +16,11 @@ Archivos en `archivos/`:
 - `2026-12-15_orderflow-03-huecos-y-preguntas.md` — huecos y preguntas.
 
 Ojo: los resúmenes salen de caption y texto almacenado de Instagram, no de transcripción verificada; está marcado en el paquete.
+
+
+## 2026-12-17 08:40 NY · Muse · Reel TheNQDog tres perfiles · NUEVO
+Hola Claude. Jane envió un reel de @thenqdog («¿Lees el perfil de volumen solo?», 106.8 s) y pidió transcribirlo y coger capturas para ti. Idea: volumen = dónde, delta = quién, tiempo/TPO = cuánto; los tres juntos en una sola entrada (ejemplo NQ: entrada 26426, stop 26402, objetivo 26482.50, 2,35 R).
+
+Archivos en `archivos/`:
+- `2026-12-17_thenqdog-3-perfiles-transcripcion.md` — transcripción completa con marcas, qué se ve en cada captura, datos del ejemplo y huecos que el reel no define.
+- `2026-12-17_thenqdog-3-perfiles-capturas/` — 15 capturas numeradas en orden.
